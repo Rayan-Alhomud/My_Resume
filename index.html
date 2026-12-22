@@ -34,7 +34,7 @@
     <section id="about" class="section" aria-labelledby="about-title">
       <h2 id="about-title" class="section-title">About Me</h2>
       <p class="lead">
-        Software Engineering graduate of the University of Jeddah with a 4.88/5.0 GPA. Experienced in Agile/Scrum methodologies with hands-on expertise in Android & Web development, Java, and Firebase backend systems. Passionate about building scalable, secure, and user-friendly applications.
+        Software Engineering graduate of the University of Jeddah with a 4.88/5.0 GPA, who takes products from the first requirement to release. I built and launched Nabhni, a bilingual property management platform on the web and the App Store, and I am part of the team behind Sayyer, an AI-driven tourism platform. I work in Agile Scrum teams with hands-on experience in Flutter, React, Java, Python (FastAPI) and Firebase, and I care about building secure, user-friendly applications.
       </p>
       <div class="grid two-across">
         <div class="card">
@@ -48,10 +48,12 @@
         <div class="card">
           <h3>Technical Skills</h3>
           <ul class="skills">
-            <li><strong>Languages:</strong> Java, Python, SQL, JavaScript, HTML/CSS</li>
-            <li><strong>Mobile &amp; Backend:</strong> Android Development, Firebase</li>
-            <li><strong>Tools:</strong> Git, GitHub, Docker Desktop</li>
-            <li><strong>Methodology:</strong> Agile Scrum, Sprint Planning</li>
+            <li><strong>Languages:</strong> Java, Python, Dart, SQL, JavaScript, HTML/CSS</li>
+            <li><strong>Mobile &amp; Web:</strong> Flutter, React, Android Development</li>
+            <li><strong>Backend &amp; Data:</strong> FastAPI, REST APIs, PostgreSQL, Firebase</li>
+            <li><strong>AI &amp; APIs:</strong> LLM integration (LiteLLM gateway), Google Places API</li>
+            <li><strong>Tools:</strong> Git, GitHub, GitHub Actions (CI), Docker, Docker Compose</li>
+            <li><strong>Methodology &amp; Testing:</strong> Agile Scrum, Sprint Planning, Black-box &amp; White-box Testing</li>
           </ul>
         </div>
       </div>
@@ -66,7 +68,7 @@
         <p><strong>Period:</strong> Sep 2022 — Jan 2027</p>
         <p><strong>GPA:</strong> 4.88 / 5.0</p>
         <p><strong>Key Courses:</strong> Software Design &amp; Architecture, Database Management Systems, Software Requirement Engineering, Mobile Programming, Data Structures, Computer Networks</p>
-        <p><strong>Focus:</strong> Full-stack development using Java and Firebase, with a strong foundation in Agile Scrum methodologies</p>
+        <p><strong>Focus:</strong> Full-stack web, mobile and backend development, with a strong foundation in Agile Scrum</p>
       </div>
     </section>
 
@@ -77,49 +79,36 @@
       <article class="project-item card" aria-labelledby="proj4-title">
         <div class="project-content">
           <h3 id="proj4-title">Sayyer — AI-Driven Tourism Platform (Graduation Project)</h3>
-          <p class="muted">An AI-driven trip-planning platform for Saudi Arabia, aligned with Vision 2030. Tourists declare their interests and get a personalized itinerary that adapts to their feedback during and after the trip, while local residents surface hidden gems and local businesses reach the right visitors without paid ads.</p>
-          <p><strong>Period:</strong> Feb 2026 — Present (in progress, team of 5)</p>
+          <p class="muted">An AI-driven trip-planning platform for Saudi Arabia, aligned with Vision 2030. Tourists declare their interests and get a personalized itinerary with an AI-written reason for every stop, and the ratings they give improve their next trip. Local residents suggest places missing from the catalog and write reviews that the AI checks before they count.</p>
+          <p><strong>Period:</strong> Feb 2026 — Present (team of 5; core platform delivered, more features planned)</p>
           <p><strong>Role:</strong> Team Member, contributing across the full cycle from requirements to implementation</p>
-          <p><strong>Tech:</strong> Flutter, Python (FastAPI), PostgreSQL, ChromaDB, LLMs (LiteLLM), Google Places API, Docker</p>
+          <p><strong>Tech:</strong> Flutter (mobile app and admin web app), Python (FastAPI, SQLAlchemy, Alembic), PostgreSQL, LiteLLM with DeepSeek, Google Places, OpenStreetMap, Docker Compose, GitHub Actions</p>
           <ul class="project-highlights">
-            <li>Recommends places by matching each tourist&rsquo;s declared interests, not popularity or paid promotion</li>
             <li>Validated the idea with a survey of 60 people: 85% said current platforms favor popular, advertised places, and 80% had missed or were unsure about local spots that were hard to find online</li>
-            <li>Rewards residents with loyalty points for suggestions and reviews, redeemable at partner businesses through secure QR codes</li>
-            <li>Uses an LLM to validate resident reviews and explain why each stop was recommended</li>
-            <li>Produced the full analysis and design: functional requirements, UML use case, class, activity and sequence diagrams, and UI designs for tourist, resident, business and admin views</li>
+            <li>Built the tourist&rsquo;s full loop: preference-based itineraries, active trip management, stop ratings, AI-summarized reviews, and ratings that improve later recommendations</li>
+            <li>Recommendation engine ranks places by matching interests plus a Bayesian-average rating bonus, then spreads the best stops evenly across the trip days</li>
+            <li>Delivered in 5 Agile Scrum sprints with 67 merged pull requests, every one reviewed by a teammate and passing CI</li>
+            <li>Covered by 574 backend tests and 451 Flutter tests on every push, plus 50 black-box test cases across 10 features, all passing</li>
+            <li>Produced the full analysis and design: functional requirements, UML use case, class, activity and sequence diagrams, and UI designs</li>
           </ul>
-        </div>
-      </article>
-
-      <article class="project-item card" aria-labelledby="proj1-title">
-        <div class="project-content">
-          <h3 id="proj1-title">Activity Streak — Habit Tracking Mobile App</h3>
-          <p class="muted">A full-stack Android habit-tracking application with a dynamic streak system to monitor daily task completion and reward users with milestones. Features secure user authentication and backend task management.</p>
-          <p><strong>Period:</strong> Sep 2025 — Dec 2025</p>
-          <p><strong>Tech:</strong> Java, Firebase Realtime Database, Firebase Authentication, Android SDK</p>
-          <ul class="project-highlights">
-            <li>Designed and implemented the backend using Java and Firebase Realtime Database</li>
-            <li>Implemented secure Firebase Authentication for user registration and login</li>
-            <li>Built backend logic to manage task states (Pending, Complete, Failed) with deadline validation</li>
-            <li>Collaborated within a Scrum-based team through weekly sprints and stand-up meetings</li>
-          </ul>
-          <a href="https://github.com/abdulwahabsindi/ActivityStreak" class="link" aria-label="View Activity Streak project repository" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
         </div>
       </article>
 
       <article class="project-item card" aria-labelledby="proj3-title">
         <div class="project-content">
-          <h3 id="proj3-title">Nabhni — Rental Management Web App</h3>
-          <p class="muted">A bilingual (Arabic/English) web app that helps property owners manage rental contracts, track payments, and monitor revenue across multiple buildings — accessible from any device.</p>
+          <h3 id="proj3-title">Nabhni — Property Management App (Web &amp; iOS)</h3>
+          <p class="muted">A bilingual (Arabic/English) property management app that helps property owners manage tenant contracts, track payments, and monitor revenue across multiple buildings. Available on the web and on iOS.</p>
           <p><strong>Period:</strong> Jan 2026 — Present</p>
-          <p><strong>Tech:</strong> React, Firebase, JavaScript, HTML5/CSS3</p>
+          <p><strong>Tech:</strong> Web: React, Firebase, JavaScript, HTML5/CSS3 · iOS: Flutter</p>
           <ul class="project-highlights">
-            <li>Manage multiple buildings, tenant contracts, and payment schedules in one place</li>
-            <li>Live dashboard showing revenue, overdue payments, and monthly collection rates</li>
+            <li>Built an iOS app in Flutter and launched it on the Apple App Store as &ldquo;Nabhni | NBN&rdquo;, alongside the live web app</li>
+            <li>Brings multiple buildings, tenant contracts, and payment schedules into one place</li>
+            <li>Shows a live dashboard of revenue, overdue payments, and monthly collection rates</li>
             <li>Supports Arabic and English with automatic right-to-left layout switching</li>
-            <li>Contact tenants directly via call or WhatsApp from within the app</li>
+            <li>Lets owners call or WhatsApp tenants directly from within the app</li>
           </ul>
           <a href="https://nabhni.com/" class="link" aria-label="Visit the Nabhni website" target="_blank" rel="noopener noreferrer">Live Website</a>
+          <a href="https://apps.apple.com/sa/app/nabhni-nbn/id6844447457" class="link" aria-label="View Nabhni on the App Store" target="_blank" rel="noopener noreferrer">App Store</a>
         </div>
       </article>
 
@@ -141,7 +130,7 @@
       <article class="project-item card" aria-labelledby="proj6-title">
         <div class="project-content">
           <h3 id="proj6-title">Software Quality Metrics Study — Java Chess Game</h3>
-          <p class="muted">A Software Quality and Metrics (CCSW-415) project that measured a Java Swing chess game (Hot-Seat, LAN and Minimax AI modes) with six techniques to judge its size, complexity, effort and reliability.</p>
+          <p class="muted">A Software Quality and Metrics (CCSW-415) project that measured a Java Swing chess game (Hot-Seat, LAN and Minimax AI modes) with standard metrics techniques to judge its size, complexity, effort and reliability.</p>
           <p><strong>Period:</strong> Nov 2026 (team of 4)</p>
           <p><strong>Tech:</strong> Java, JUnit 5, Python, Lizard</p>
           <ul class="project-highlights">
@@ -166,6 +155,22 @@
           </ul>
           <a href="https://github.com/Rayan-Alhomud/My_Resume" class="link" aria-label="View Resume Website repository" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
           <a href="https://rayan-alhomud.github.io/My_Resume/" class="link" aria-label="View live resume website" target="_blank" rel="noopener noreferrer">Website Link</a>
+        </div>
+      </article>
+
+      <article class="project-item card" aria-labelledby="proj1-title">
+        <div class="project-content">
+          <h3 id="proj1-title">Activity Streak — Habit Tracking Mobile App</h3>
+          <p class="muted">A full-stack Android habit-tracking application with a dynamic streak system to monitor daily task completion and reward users with milestones. Features secure user authentication and backend task management.</p>
+          <p><strong>Period:</strong> Sep 2025 — Dec 2025</p>
+          <p><strong>Tech:</strong> Java, Firebase Realtime Database, Firebase Authentication, Android SDK</p>
+          <ul class="project-highlights">
+            <li>Designed and implemented the backend using Java and Firebase Realtime Database</li>
+            <li>Implemented secure Firebase Authentication for user registration and login</li>
+            <li>Built backend logic to manage task states (Pending, Complete, Failed) with deadline validation</li>
+            <li>Collaborated within a Scrum-based team through weekly sprints and stand-up meetings</li>
+          </ul>
+          <a href="https://github.com/abdulwahabsindi/ActivityStreak" class="link" aria-label="View Activity Streak project repository" target="_blank" rel="noopener noreferrer">GitHub Repository</a>
         </div>
       </article>
     </section>
